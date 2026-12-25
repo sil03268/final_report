@@ -1,0 +1,13 @@
+# 원자료와 큰 가공 자료는 올리지 않는다
+all.csv
+fin_changes.csv
+earnings_changes.csv
+failed.csv
+agg_*.csv
+*.csv.gz
+/data/raw/
+# 설정·비밀
+.env
+config.local.*
+__pycache__/
+*.pyc
