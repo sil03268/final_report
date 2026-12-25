@@ -2,7 +2,6 @@
 
 - 보고서: [report/report.md](report/report.md)
 - AI 사용 기록: [docs/ai_log.md](docs/ai_log.md)
-- 발표 자료(HTML): [입력 필요: GitHub Pages 주소]
 
 ## 한 문장 결론 아홉 개
 1. 공통 1: 시작 시총 상위 30종목 중 22개(73%)가 끝에도 상위 30위에 있었고 8개가 새로 들어왔다.
