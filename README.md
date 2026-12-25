@@ -1,6 +1,6 @@
 # 방송과엔터테인먼트 업종 분석 (주식 아카이브 2024-03-27 ~ 2026-09-02)
 
-- 보고서: [report/report.md](report/report.md)
+- 보고서: [report.md](report.md)
 - AI 사용 기록: [docs/ai_log.md](docs/ai_log.md)
 
 ## 한 문장 결론 아홉 개
